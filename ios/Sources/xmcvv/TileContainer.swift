@@ -71,7 +71,7 @@ enum TileContainer {
         }
 
         var offset = 16
-        var tiles: [Tile] = []
+        var tiles: [TileFrame.Tile] = []
         tiles.reserveCapacity(count)
         for index in 0..<count {
             guard offset + 12 <= bytes.count else { throw TileParseError.brokenTile(index: index) }
@@ -87,7 +87,7 @@ enum TileContainer {
             let jpeg = Data(bytes[offset..<(offset + length)])
             offset += length
             if length > 0, w > 0, h > 0 {
-                tiles.append(Tile(x: x, y: y, w: w, h: h, jpeg: jpeg))
+                tiles.append(TileFrame.Tile(x: x, y: y, w: w, h: h, jpeg: jpeg))
             }
         }
         return TileFrame(full: full, tileSize: tileSize, width: width, height: height, tiles: tiles)
