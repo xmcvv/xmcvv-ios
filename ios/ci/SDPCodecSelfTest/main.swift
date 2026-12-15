@@ -61,7 +61,9 @@ let sample = sampleLines.joined(separator: "\r\n") + "\r\n"
 // Python 侧（gzip.compress(level=9) + base64url 去填充）生成的固定样本。
 let pythonBlob = "H4sIAAAAAAAC_32QTW7CMBCF95FyB1_AxXacQEbKAghIqBQhEdTSnXEMWI0TE5sf9fQladlWsxl980bvzVwzEgZNhhFPKB1GlBPCI0JiGkUJYmixQos1R5QNX8ijaBi4DIeBzwh67Ins2DYXC5PtKl_Ofom6eyMsFlXV3LDRd1V21DhdYqeMqL2WgN7fNmFgMmFtpaXwuqlRirb5epAXy81gMy3W6Kb2rZe4FF7Ik6hrVYWBzP7ykD5N76elwpdDK47w-kkPT2JvJYwc2Z2JYUV0LdLdmV3Tjz2VT0VjO1sHvtXyq1IdPuj6qFrb6tqDOwnM4gRFE-A5pGOgU2BzSBIYP3oKjEEUAecQxx0cDmE0gjTtppMJTKeQ5zCbwXwOhPyj72yd8o8fCun1tY9hdAn9aU56i23TeogJ6YkRd2yUc-KosNPfCljCKOdh8AOMgyF-xwEAAA"
 
-let blob = SDPCodec.encode(sample)
+guard let blob = SDPCodec.encode(sample), blob.isEmpty == false else {
+    fail("encode 返回空（gzip 失败）")
+}
 check("blob 非空", blob.isEmpty == false)
 check("blob 单行无空白", blob.rangeOfCharacter(from: .whitespacesAndNewlines) == nil)
 check("blob 是 base64url", !blob.contains("+") && !blob.contains("/") && !blob.contains("="))
