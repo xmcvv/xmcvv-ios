@@ -1,9 +1,10 @@
 import SwiftUI
 import UIKit
 
-/// 设备详情：完整字段 + 远程控制占位。
+/// 设备详情：完整字段 + 观看屏幕入口。
 struct DeviceDetailView: View {
     let device: DeviceInfo
+    @ObservedObject var model: AppModel
     @State private var copied = false
 
     var body: some View {
@@ -143,36 +144,53 @@ struct DeviceDetailView: View {
     private var remoteCard: some View {
         VStack(alignment: .leading, spacing: 12) {
             HStack(spacing: 7) {
-                Image(systemName: "lock.shield.fill")
+                Image(systemName: "eye.fill")
                     .font(.system(size: 12, weight: .semibold))
-                    .foregroundColor(Theme.warn)
-                Text("远程控制")
+                    .foregroundColor(Theme.accent)
+                Text("远程画面")
                     .font(.system(size: 12, weight: .semibold))
                     .foregroundColor(Theme.textSecondary)
                 Spacer(minLength: 0)
-                Text("即将上线")
+                Text("只看不发输入")
                     .font(.system(size: 10.5, weight: .semibold))
-                    .foregroundColor(Theme.warn)
+                    .foregroundColor(Theme.accent)
                     .padding(.horizontal, 8)
                     .padding(.vertical, 3)
-                    .background(Capsule().fill(Theme.warn.opacity(0.13)))
+                    .background(Capsule().fill(Theme.accent.opacity(0.14)))
             }
 
-            Text("桌面画面、键盘鼠标通道与文件传输将在后续版本开放。本版本只做设备发现与状态查看，需要远程操作请先在电脑端使用 p2pcmd。")
+            Text("观看这台电脑的实时桌面画面。本版本只接收画面，不发送任何键盘或鼠标输入；需要实际操作请在电脑端使用 p2pcmd。")
                 .font(.system(size: 12.5))
                 .foregroundColor(Theme.textSecondary)
                 .fixedSize(horizontal: false, vertical: true)
 
-            HStack(spacing: 8) {
-                Image(systemName: "hand.tap.fill")
-                    .font(.system(size: 12))
-                    .foregroundColor(Theme.textTertiary)
-                Text("连接建立后，此页将显示画面预览与操作面板")
-                    .font(.system(size: 11.5))
-                    .foregroundColor(Theme.textTertiary)
+            NavigationLink {
+                ScreenView(device: device, server: model.server, token: model.token)
+            } label: {
+                HStack(spacing: 8) {
+                    Image(systemName: "play.rectangle.fill")
+                        .font(.system(size: 13, weight: .semibold))
+                    Text("观看屏幕")
+                        .font(.system(size: 14, weight: .semibold))
+                    Spacer(minLength: 0)
+                    Image(systemName: "chevron.right")
+                        .font(.system(size: 11, weight: .bold))
+                }
+                .foregroundColor(Color(red: 0.04, green: 0.09, blue: 0.13))
+                .padding(.horizontal, 16)
+                .padding(.vertical, 12)
+                .background(
+                    RoundedRectangle(cornerRadius: 13, style: .continuous)
+                        .fill(
+                            LinearGradient(
+                                colors: [Theme.accent, Theme.accent.opacity(0.78)],
+                                startPoint: .topLeading,
+                                endPoint: .bottomTrailing
+                            )
+                        )
+                )
             }
-            .padding(.vertical, 8)
-            .frame(maxWidth: .infinity, alignment: .leading)
+            .buttonStyle(.plain)
         }
         .padding(16)
         .card(radius: 20)

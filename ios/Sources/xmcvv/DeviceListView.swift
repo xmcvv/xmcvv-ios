@@ -16,7 +16,7 @@ struct DeviceListView: View {
             }
             .toolbar(.hidden, for: .navigationBar)
             .navigationDestination(for: DeviceInfo.self) { device in
-                DeviceDetailView(device: device)
+                DeviceDetailView(device: device, model: model)
             }
         }
         .task { await poll() }

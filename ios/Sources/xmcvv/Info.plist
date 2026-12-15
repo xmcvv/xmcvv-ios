@@ -45,6 +45,6 @@
 		<true/>
 	</dict>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>xmcvv 需要访问局域网内的设备，以读取设备在线状态。</string>
+	<string>xmcvv 需要访问局域网内的设备：读取在线状态，并与被控端建立点对点画面连接。</string>
 </dict>
 </plist>
