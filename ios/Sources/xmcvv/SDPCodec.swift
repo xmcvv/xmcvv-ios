@@ -16,10 +16,11 @@ import zlib
 enum SDPCodec {
     // MARK: - 对外
 
-    /// 原始 SDP → 单行 blob（gzip + base64url 无填充）。
-    static func encode(_ sdp: String) -> String {
+    /// 原始 SDP → 单行 blob（gzip + base64url 无填充）。压缩失败返回 nil，
+    /// 绝不退化成未压缩的原始 SDP——那会让对端 Decode 失败。
+    static func encode(_ sdp: String) -> String? {
         let plain = Data(sdp.utf8)
-        let payload = gzip(plain) ?? plain
+        guard plain.isEmpty == false, let payload = gzip(plain) else { return nil }
         return base64URL(payload)
     }
 
@@ -77,6 +78,9 @@ enum SDPCodec {
     private static let zOk: Int32 = 0
     private static let zStreamEnd: Int32 = 1
     private static let zBufError: Int32 = -5
+    private static let flushNone: Int32 = 0   // Z_NO_FLUSH
+    private static let flushFinish: Int32 = 4 // Z_FINISH（注意不是 Z_PARTIAL_FLUSH=1）
+
     /// zlib 只校验版本号首字符（"1"），这里给一个正常的版本串即可。
     private static let versionString = "1.2.11"
 
@@ -103,7 +107,7 @@ enum SDPCodec {
                 buffer.withUnsafeMutableBufferPointer { out in
                     stream.next_out = out.baseAddress
                     stream.avail_out = uInt(chunk)
-                    status = deflate(&stream, 1) // Z_FINISH
+                    status = deflate(&stream, flushFinish)
                     produced = chunk - Int(stream.avail_out)
                 }
                 if produced > 0 {
@@ -142,7 +146,7 @@ enum SDPCodec {
                 buffer.withUnsafeMutableBufferPointer { out in
                     stream.next_out = out.baseAddress
                     stream.avail_out = uInt(chunk)
-                    status = inflate(&stream, 0) // Z_NO_FLUSH
+                    status = inflate(&stream, flushNone)
                     produced = chunk - Int(stream.avail_out)
                 }
                 if produced > 0 {

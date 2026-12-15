@@ -209,9 +209,8 @@ final class ScreenEngine: NSObject, ObservableObject {
 
         // 信令上传的是 gzip + base64url 的 blob（不是原始 SDP），
         // proof 也必须对编码后的 blob 计算，否则对端验签不过。
-        let blob = SDPCodec.encode(offer)
-        guard blob.isEmpty == false else {
-            fail("offer 编码失败")
+        guard let blob = SDPCodec.encode(offer), blob.isEmpty == false else {
+            fail("offer 编码失败（gzip/base64url）")
             return
         }
         let proof = P2PCrypto.hmacHex("signal-dial:" + device.id + ":" + blob)
