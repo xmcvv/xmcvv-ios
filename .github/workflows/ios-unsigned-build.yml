@@ -1,0 +1,92 @@
+name: ios-unsigned-build
+
+# 在 GitHub macOS runner 上产出「未签名 .ipa」（xmcvv，iPhone / iOS 16+）。
+# 前提：仓库必须 public（私有仓拿不到托管 macOS runner）。
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "ios/**"
+      - ".github/workflows/ios-unsigned-build.yml"
+
+concurrency:
+  group: ios-unsigned
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-26          # 本账号可用的标签；macos-14 会报 configuration not supported
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Toolchain versions
+        run: |
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        working-directory: ios
+        run: |
+          xcodegen generate          # project.yml 里必须显式写 scheme:，否则 -scheme 找不到
+          ls -la *.xcodeproj
+
+      - name: Build (no signing)
+        working-directory: ios
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project xmcvv.xcodeproj \
+            -scheme xmcvv \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            DEVELOPMENT_TEAM="" \
+            ONLY_ACTIVE_ARCH=NO \
+            CURRENT_PROJECT_VERSION="${{ github.run_number }}" \
+            build | tee ../xcodebuild.log
+          # 注意：不要在这里传 MARKETING_VERSION——会盖掉 project.yml/Info.plist，
+          # 改版本时只改 project.yml 一处（Info.plist 写 $(MARKETING_VERSION)）。
+
+      - name: Asset catalog check
+        working-directory: ios
+        run: |
+          APP="build/Build/Products/Release-iphoneos/xmcvv.app"
+          test -d "$APP"
+          du -sh "$APP/Assets.car"
+          plutil -p "$APP/Info.plist" | grep -E 'CFBundleIconName|Assets' || true
+
+      - name: Package unsigned ipa
+        working-directory: ios
+        run: |
+          set -o pipefail
+          APP="build/Build/Products/Release-iphoneos/xmcvv.app"
+          test -d "$APP"
+          # Info.plist 转 binary
+          plutil -convert binary1 "$APP/Info.plist"
+          plutil -p "$APP/Info.plist" | head -5
+          ls "$APP" | head -20
+          mkdir -p out/Payload
+          cp -R "$APP" out/Payload/
+          cd out && zip -qry xmcvv.ipa Payload
+          unzip -l xmcvv.ipa | head -20
+          # 版本号来自 Info.plist：必须写成 $(MARKETING_VERSION)，否则这里永远是写死的旧值
+          /usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' Payload/xmcvv.app/Info.plist
+          /usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' Payload/xmcvv.app/Info.plist || true
+          du -sh xmcvv.ipa
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: unsigned-ipa
+          path: |
+            ios/out/xmcvv.ipa
+            xcodebuild.log
+          if-no-files-found: warn

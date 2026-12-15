@@ -1,0 +1,4 @@
+ios/build/
+ios/*.xcodeproj/
+dl/
+.DS_Store
