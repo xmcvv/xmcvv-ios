@@ -57,6 +57,12 @@ final class ScreenEngine: NSObject, ObservableObject {
 
     private var factory: RTCPeerConnectionFactory?
     private var peer: RTCPeerConnection?
+    /// offer 之前先建的 setup 通道：SDP 里必须有 m=application 段对端（pion）才接受。
+    private var setupChannel: RTCDataChannel?
+
+    private static let setupLabel = "p2pcmd/v1/setup/0"
+    private static let heartbeatPrefix = "p2pcmd/v1/hb/"
+
 
     private struct Pending {
         var label: String
@@ -149,6 +155,16 @@ final class ScreenEngine: NSObject, ObservableObject {
         }
         self.peer = peer
 
+        // 在 CreateOffer 之前建 setup 通道：SDP 才会带上 m=application 段，
+        // 否则 pion 侧的 SetRemoteDescription 会直接拒绝（"bad offer"）。
+        if let setup = peer.dataChannel(forLabel: ScreenEngine.setupLabel, configuration: RTCDataChannelConfiguration()) {
+            setup.delegate = self
+            self.setupChannel = setup
+        } else {
+            fail("无法创建 setup data channel")
+            return
+        }
+
         peer.offer(for: constraints) { description, error in
             self.queue.async {
                 if let error = error {
@@ -191,7 +207,14 @@ final class ScreenEngine: NSObject, ObservableObject {
         guard stopped == false else { return }
         setStatus("正在拨号…")
 
-        let proof = P2PCrypto.hmacHex("signal-dial:" + device.id + ":" + offer)
+        // 信令上传的是 gzip + base64url 的 blob（不是原始 SDP），
+        // proof 也必须对编码后的 blob 计算，否则对端验签不过。
+        let blob = SDPCodec.encode(offer)
+        guard blob.isEmpty == false else {
+            fail("offer 编码失败")
+            return
+        }
+        let proof = P2PCrypto.hmacHex("signal-dial:" + device.id + ":" + blob)
         let base: URL
         do {
             base = try SignalClient(server: server, token: token).baseURL()
@@ -210,8 +233,8 @@ final class ScreenEngine: NSObject, ObservableObject {
         request.setValue("Bearer " + token, forHTTPHeaderField: "Authorization")
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.setValue("application/json", forHTTPHeaderField: "Accept")
-        request.setValue("xmcvv-ios/1.1", forHTTPHeaderField: "User-Agent")
-        let payload: [String: Any] = ["device": device.id, "offer": offer, "proof": proof]
+        request.setValue("xmcvv-ios/1.2", forHTTPHeaderField: "User-Agent")
+        let payload: [String: Any] = ["device": device.id, "offer": blob, "proof": proof]
         guard let body = try? JSONSerialization.data(withJSONObject: payload) else {
             fail("拨号请求编码失败")
             return
@@ -263,7 +286,12 @@ final class ScreenEngine: NSObject, ObservableObject {
 
     private func applyAnswer(_ answer: String) {
         guard let peer = peer else { return }
-        let description = RTCSessionDescription(type: .answer, sdp: answer)
+        // 服务端回的是 blob：先 base64url 解码 + gunzip 拿回原始 SDP。
+        guard let raw = SDPCodec.decode(answer) else {
+            fail("answer 解码失败（对端返回的不是 p2pcmd blob）")
+            return
+        }
+        let description = RTCSessionDescription(type: .answer, sdp: raw)
         peer.setRemoteDescription(description) { error in
             self.queue.async {
                 if let error = error {
@@ -525,6 +553,7 @@ final class ScreenEngine: NSObject, ObservableObject {
     private func teardownPeer() {
         pending?.channel.close()
         pending = nil
+        setupChannel = nil
         if let peer = peer {
             peer.delegate = nil
             peer.close()
@@ -658,7 +687,12 @@ extension ScreenEngine: RTCPeerConnectionDelegate {
 
     func peerConnection(_ peerConnection: RTCPeerConnection, didRemove candidates: [RTCIceCandidate]) {}
 
-    func peerConnection(_ peerConnection: RTCPeerConnection, didOpen dataChannel: RTCDataChannel) {}
+    func peerConnection(_ peerConnection: RTCPeerConnection, didOpen dataChannel: RTCDataChannel) {
+        // 被控端会开一条反向心跳通道（p2pcmd/v1/hb/*）；Go 客户端收到就原样回显。
+        if dataChannel.label.hasPrefix(ScreenEngine.heartbeatPrefix) {
+            dataChannel.delegate = self
+        }
+    }
 
     private func handleIceState(_ state: RTCIceConnectionState) {
         guard running else { return }
@@ -680,6 +714,11 @@ extension ScreenEngine: RTCDataChannelDelegate {
     func dataChannel(_ dataChannel: RTCDataChannel, didReceiveMessageWith buffer: RTCDataBuffer) {
         let label = dataChannel.label
         let data = buffer.data
+        // 反向心跳：原样回显时间戳，被控端据此计算 RTT。
+        if label.hasPrefix(ScreenEngine.heartbeatPrefix) {
+            _ = dataChannel.sendData(RTCDataBuffer(data: data, isBinary: true))
+            return
+        }
         queue.async { self.handleMessage(label: label, data: data) }
     }
 }
