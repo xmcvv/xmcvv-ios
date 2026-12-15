@@ -114,20 +114,30 @@ struct SignalClient {
         }
     }
 
+    /// 看门狗以 "<设备ID>-W" 注册、host_kind=watchdog，只发心跳、不能连接/观看，
+    /// 出现在设备列表里只会误导人，解析后直接过滤掉。
+    static func isWatchdog(_ device: DeviceInfo) -> Bool {
+        if device.hostKind.lowercased() == "watchdog" { return true }
+        return device.id.uppercased().hasSuffix("-W")
+    }
+
     static func decodeDevices(_ data: Data) throws -> [DeviceInfo] {
         let root = try? JSONSerialization.jsonObject(with: data, options: [])
+        var parsed: [DeviceInfo] = []
         if let object = root as? [String: Any] {
             if let list = object["devices"] as? [[String: Any]] {
-                return list.compactMap(DeviceInfo.parse)
+                parsed = list.compactMap(DeviceInfo.parse)
+            } else if let list = object["items"] as? [[String: Any]] {
+                parsed = list.compactMap(DeviceInfo.parse)
+            } else {
+                throw SignalError.badPayload
             }
-            if let list = object["items"] as? [[String: Any]] {
-                return list.compactMap(DeviceInfo.parse)
-            }
+        } else if let list = root as? [[String: Any]] {
+            parsed = list.compactMap(DeviceInfo.parse)
+        } else {
+            throw SignalError.badPayload
         }
-        if let list = root as? [[String: Any]] {
-            return list.compactMap(DeviceInfo.parse)
-        }
-        throw SignalError.badPayload
+        return parsed.filter { !isWatchdog($0) }
     }
 
     static func message(for error: Error) -> String {

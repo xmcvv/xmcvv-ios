@@ -1,0 +1,419 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project xmcvv.xcodeproj -scheme xmcvv -configuration Release -sdk iphoneos -destination generic/platform=iOS -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= DEVELOPMENT_TEAM= ONLY_ACTIVE_ARCH=NO CURRENT_PROJECT_VERSION=4 build
+
+Build settings from command line:
+    CODE_SIGN_IDENTITY = 
+    CODE_SIGNING_ALLOWED = NO
+    CODE_SIGNING_REQUIRED = NO
+    CURRENT_PROJECT_VERSION = 4
+    DEVELOPMENT_TEAM = 
+    ONLY_ACTIVE_ARCH = NO
+    SDKROOT = iphoneos26.5
+
+Resolve Package Graph
+
+Fetching from https://github.com/stasel/WebRTC
+
+Creating working copy of package ‘WebRTC’
+
+Checking out 159.0.0 of package ‘WebRTC’
+
+
+Resolved source packages:
+  WebRTC: https://github.com/stasel/WebRTC @ 159.0.0
+
+note: Using codesigning identity override: 
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'xmcvv' in project 'xmcvv'
+        ➜ Explicit dependency on target 'WebRTC' in project 'WebRTC'
+    Target 'WebRTC' in project 'WebRTC' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: a74df1aedf0b52eb7aea7d9aba9d8d96
+Build description path: /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/XCBuildData/a74df1aedf0b52eb7aea7d9aba9d8d96.xcbuilddata
+CreateBuildDirectory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/xmcvv.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products
+
+CreateBuildDirectory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/xmcvv.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex
+
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/xmcvv.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -o /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+
+WriteAuxiliaryFile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv-21bb4267c52ab7d4127f93d2a1d0407b-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/xmcvv.xcodeproj
+    write-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv-21bb4267c52ab7d4127f93d2a1d0407b-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/xmcvv.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos
+
+CreateBuildDirectory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/xmcvv.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/xmcvv.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+ProcessXCFramework /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/SourcePackages/artifacts/webrtc/WebRTC/WebRTC.xcframework /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/WebRTC.framework ios
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/xmcvv.xcodeproj
+    builtin-process-xcframework --xcframework /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/SourcePackages/artifacts/webrtc/WebRTC/WebRTC.xcframework --platform ios --target-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos
+
+CreateBuildDirectory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/PackageFrameworks
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/xmcvv.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/PackageFrameworks
+
+CreateBuildDirectory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/xmcvv.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv.hmap (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    write-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv.DependencyStaticMetadataFileList (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    write-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv.DependencyMetadataFileList (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    write-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-project-headers.hmap (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    write-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-own-target-headers.hmap (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    write-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-generated-files.hmap (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    write-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-all-target-headers.hmap (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    write-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-all-non-framework-target-headers.hmap (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    write-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv_const_extract_protocols.json (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    write-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.SwiftFileList (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    write-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.SwiftConstValuesFileList (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    write-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.LinkFileList (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    write-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv-OutputFileMap.json (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    write-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv-OutputFileMap.json
+
+MkDir /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/Frameworks (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    /bin/mkdir -p /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/Frameworks
+
+MkDir /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    /bin/mkdir -p /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app
+
+MkDir /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_output/unthinned (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    /bin/mkdir -p /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_output/thinned (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    /bin/mkdir -p /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/Assets.xcassets (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/Assets.xcassets --compile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphoneos --bundle-identifier com.xmcvv.app --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+Copy /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/Frameworks/WebRTC.framework /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/SourcePackages/artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -bitcode-strip all -bitcode-strip-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip -resolve-src-symlinks -remove-static-executable /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/SourcePackages/artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/Frameworks
+/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/SourcePackages/artifacts/webrtc/WebRTC/WebRTC.xcframework/ios-arm64/WebRTC.framework/WebRTC -r -o /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/Frameworks/WebRTC.framework/WebRTC
+
+CompileAssetCatalogVariant thinned /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/Assets.xcassets (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/Assets.xcassets --compile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphoneos
+/* com.apple.actool.compilation-results */
+/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver xmcvv normal arm64 com.apple.xcode.tools.swift.compiler (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name xmcvv -O -whole-module-optimization @/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos -F /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-generated-files.hmap -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-own-target-headers.hmap -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-project-headers.hmap -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv-Swift.h -working-directory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios -no-emit-module-separately-wmo
+
+SwiftDriver\ Compilation xmcvv normal arm64 com.apple.xcode.tools.swift.compiler (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name xmcvv -O -whole-module-optimization @/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos -F /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-generated-files.hmap -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-own-target-headers.hmap -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-project-headers.hmap -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv-Swift.h -working-directory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios -no-emit-module-separately-wmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/SwiftShims-3SJG3YQQY5JX6G6R85SSR3FZE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_stdbool-4IP02I8LN6DB3B3SFPRZ2F1B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_SwiftConcurrencyShims-4XSQW4MRHDOO6NMDBGJU8BX3U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_stdarg-CGVF3Y00ZT6HLZTLP8B6K6K69.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_float-E9J7S6LMD8L9MO918EN6ZR02L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/ptrauth-1C3KB8VIYUMEOLIAC2DIP8CIC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/ptrcheck-6OKVYZELYDGDD97GETC4YAO16.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/DeveloperToolsSupport-EB17KMIDN3YHYH7H2KKAWEVH6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_stddef-BC9JJP3F70S75S5AIATAFU42W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_AvailabilityInternal-1UGPIIXUV463X1LLF49T210DO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_DarwinFoundation1-478VIM3ELQ69EAJLYL083PG8L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_limits-4999MDKL8E41LK41FKHUPQ5FF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_DarwinFoundation2-BC8REHO499F8NIZ8LBG8TT2XQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_stdint-BL836XUVXC419Y6R4LDE7XQW4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_tgmath-5ZKH93YZ7NQ8ZWCTRIE14ESWN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/sys_types-2S2H4KGSZDLI872CA0O0QYH3N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_stdatomic-B30H9S2OSTJO2ZBH6WK7WYA06.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_intrinsics-76FGVPS7Y3H6UK0NE333S3Z2U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_DarwinFoundation3-92TID8QM6579HQCEP1SDITSGX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_inttypes-BSK4IGKVSF06QNRS9NT6I0IEQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Darwin-7CJWNRW20XT097Q5Y0NLAWLE7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/simd-BE6J9RL0G5T0LNDKZVT961UDJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/ObjectiveC-CKQUOFZ61U63VP9PVS7JX20DO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/MachO-2W5K3ZAKSUS7HJE6PDOUC8X0H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/os_object-DNYI2J2VTF41U3V5K0RSXQOGZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Spatial-4YY9725KWDJJ2XG49REITZ442.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/os_workgroup-952E46HS3FSM2FSI7OE3A0ZLH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Dispatch-1AB58HWDPO1TPEUGAW04PCLDN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/XPC-CVVQUYMDX2NCAGEDP0BZ017ED.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/dnssd-996OG8YY1FCLDXQ52BCSKF60W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreFoundation-EZTGGHCD7KX0AFKU5RNXO0CMS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/os-86G3MQJGTSVKDORPPBV6HZOVI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreAudioTypes-6VCIVS8XFUZTPDAGEUS9ZZVZW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreGraphics-AZMR21U2MOOTPMJLOE6QZNYAG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Security-4RP1RM5RFYSQDUU5TG97P54HN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CFNetwork-3DF6HM2VCZ8PSEX3TJXBOCYX5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/ImageIO-8AJAY33W6G4MLJPPP4E44V3NG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreText-JWA9MYQ1S3CWFVSXQ0GRKH68.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Foundation-EVKAU1V0NBJERXA2WTD2NB3R2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreAudio-6W1H0MX6IZQHEZRYX28RSIZIO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Accessibility-7UUV25U8WHEW99GOBJQQSB6WZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreData-7Y4ZVSZ0PSOXPKFWDAX8XC3U6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/LocalAuthentication-CLN8S8LEGRYDUWB1GH8MBRGXK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/UIUtilities-BH9WZMJB1EFNDY2HWM7XY8LNY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreTransferable-710DLSBP80BNWVBV4TZWBAUOC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Symbols-71RW5Q9SJYFE936JGQMVRBSAC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreMIDI-D8WVFSJQAWA9JNMZ3YJESGAHU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Network-835M89UYYQ8RI685VAOXYX1J6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/FileProvider-92FNQHPX1OOUQR1Y5T18PVJSA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/AudioToolbox-7ORNXN3FWEYSVKGRBBCCMKWCO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/AVRouting-3EPIPOANOSYEIFIH9F4MVYP3U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/OSLog-3Z6DYO7CEUXSSFHW1C6AYRYPO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/DataDetection-2LO2QF0K0OFMJP2QL236G0ACK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/AudioUnit-2PUCTPC7TNOJQJVNT7MTJ1PWG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/UniformTypeIdentifiers-D32YTQZ3LZ3AOARQ8CTN46I2M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/UserNotifications-2ZOVTF91ITTWUQWLCH1B7KND0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/IOSurface-1OKD0Q318A6SXMTQX5IKQXSV4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/OpenGLES-4OFR4ZCKWMEHQECRBSPS68QGA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Metal-32GJJ6BHNMA3JEAMRE31U5Q2J.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreVideo-3TE5IVPP6C5MDKBH41M7YQMN4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreMedia-6AWB97IK4V4FTK1XCVNEU8EMV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/QuartzCore-E3AH0WZNGUURHMOPPGFJ004NO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreImage-2APJKR7JU3IBAQUQ13MWF9GMA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/SwiftUICore-4GP1WIBOB9ARIP10IHSN7GCYU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/AVFAudio-EWQG5LB9AYDN92U8CUD8Q1EYN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/MediaToolbox-C1YKH3VU4BGWMX2FCI7ZUE3B1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/UIKit-2ESLVZ3LLVPG3BU7QH3WCA82.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/AVFoundation-EH69FI4M6DKKB71EDQNBBK9DA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/SwiftUI-E6BBDJ7O8M9GLGN267XL9NKWF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/WebRTC-7AZXJLUIMVMGEGANZSPOETCK2.pcm
+
+SwiftCompile normal arm64 Compiling\ AppModel.swift,\ DeviceDetailView.swift,\ DeviceListView.swift,\ LoginView.swift,\ Models.swift,\ P2PCrypto.swift,\ ScreenEngine.swift,\ ScreenView.swift,\ SettingsView.swift,\ SignalClient.swift,\ Theme.swift,\ TileContainer.swift,\ XmcvvApp.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/AppModel.swift /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/DeviceDetailView.swift /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/DeviceListView.swift /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/LoginView.swift /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/Models.swift /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/P2PCrypto.swift /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/ScreenEngine.swift /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/ScreenView.swift /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/SettingsView.swift /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/SignalClient.swift /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/Theme.swift /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/TileContainer.swift /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/XmcvvApp.swift /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources/GeneratedAssetSymbols.swift /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreMedia.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreMIDI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Synchronization.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AVFAudio.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreAudio.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/LocalAuthentication.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AudioToolbox.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AVFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CryptoKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreData.swiftmodule/arm64e-apple-ios.swiftmodule /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/UIKit-2ESLVZ3LLVPG3BU7QH3WCA82.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/XPC-CVVQUYMDX2NCAGEDP0BZ017ED.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreFoundation-EZTGGHCD7KX0AFKU5RNXO0CMS.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/FileProvider-92FNQHPX1OOUQR1Y5T18PVJSA.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreTransferable-710DLSBP80BNWVBV4TZWBAUOC.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/AVRouting-3EPIPOANOSYEIFIH9F4MVYP3U.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/ObjectiveC-CKQUOFZ61U63VP9PVS7JX20DO.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/UIUtilities-BH9WZMJB1EFNDY2HWM7XY8LNY.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CFNetwork-3DF6HM2VCZ8PSEX3TJXBOCYX5.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/AudioUnit-2PUCTPC7TNOJQJVNT7MTJ1PWG.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreGraphics-AZMR21U2MOOTPMJLOE6QZNYAG.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_stdbool-4IP02I8LN6DB3B3SFPRZ2F1B.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreMedia-6AWB97IK4V4FTK1XCVNEU8EMV.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Security-4RP1RM5RFYSQDUU5TG97P54HN.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Symbols-71RW5Q9SJYFE936JGQMVRBSAC.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/os-86G3MQJGTSVKDORPPBV6HZOVI.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Accessibility-7UUV25U8WHEW99GOBJQQSB6WZ.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/MediaToolbox-C1YKH3VU4BGWMX2FCI7ZUE3B1.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreAudioTypes-6VCIVS8XFUZTPDAGEUS9ZZVZW.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreAudio-6W1H0MX6IZQHEZRYX28RSIZIO.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Network-835M89UYYQ8RI685VAOXYX1J6.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/ptrcheck-6OKVYZELYDGDD97GETC4YAO16.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_stdarg-CGVF3Y00ZT6HLZTLP8B6K6K69.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Spatial-4YY9725KWDJJ2XG49REITZ442.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Dispatch-1AB58HWDPO1TPEUGAW04PCLDN.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_DarwinFoundation2-BC8REHO499F8NIZ8LBG8TT2XQ.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_DarwinFoundation3-92TID8QM6579HQCEP1SDITSGX.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/QuartzCore-E3AH0WZNGUURHMOPPGFJ004NO.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/OSLog-3Z6DYO7CEUXSSFHW1C6AYRYPO.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreText-JWA9MYQ1S3CWFVSXQ0GRKH68.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/MachO-2W5K3ZAKSUS7HJE6PDOUC8X0H.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_intrinsics-76FGVPS7Y3H6UK0NE333S3Z2U.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/OpenGLES-4OFR4ZCKWMEHQECRBSPS68QGA.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/DeveloperToolsSupport-EB17KMIDN3YHYH7H2KKAWEVH6.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/ImageIO-8AJAY33W6G4MLJPPP4E44V3NG.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/LocalAuthentication-CLN8S8LEGRYDUWB1GH8MBRGXK.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/SwiftUICore-4GP1WIBOB9ARIP10IHSN7GCYU.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_DarwinFoundation1-478VIM3ELQ69EAJLYL083PG8L.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/dnssd-996OG8YY1FCLDXQ52BCSKF60W.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_inttypes-BSK4IGKVSF06QNRS9NT6I0IEQ.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_stdint-BL836XUVXC419Y6R4LDE7XQW4.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/SwiftShims-3SJG3YQQY5JX6G6R85SSR3FZE.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/os_object-DNYI2J2VTF41U3V5K0RSXQOGZ.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/UserNotifications-2ZOVTF91ITTWUQWLCH1B7KND0.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_stddef-BC9JJP3F70S75S5AIATAFU42W.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_limits-4999MDKL8E41LK41FKHUPQ5FF.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Foundation-EVKAU1V0NBJERXA2WTD2NB3R2.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/SwiftUI-E6BBDJ7O8M9GLGN267XL9NKWF.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/AVFoundation-EH69FI4M6DKKB71EDQNBBK9DA.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/ptrauth-1C3KB8VIYUMEOLIAC2DIP8CIC.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_float-E9J7S6LMD8L9MO918EN6ZR02L.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/IOSurface-1OKD0Q318A6SXMTQX5IKQXSV4.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Darwin-7CJWNRW20XT097Q5Y0NLAWLE7.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/AudioToolbox-7ORNXN3FWEYSVKGRBBCCMKWCO.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/WebRTC-7AZXJLUIMVMGEGANZSPOETCK2.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreData-7Y4ZVSZ0PSOXPKFWDAX8XC3U6.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreVideo-3TE5IVPP6C5MDKBH41M7YQMN4.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/UniformTypeIdentifiers-D32YTQZ3LZ3AOARQ8CTN46I2M.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreMIDI-D8WVFSJQAWA9JNMZ3YJESGAHU.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_AvailabilityInternal-1UGPIIXUV463X1LLF49T210DO.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_tgmath-5ZKH93YZ7NQ8ZWCTRIE14ESWN.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/sys_types-2S2H4KGSZDLI872CA0O0QYH3N.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/DataDetection-2LO2QF0K0OFMJP2QL236G0ACK.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/AVFAudio-EWQG5LB9AYDN92U8CUD8Q1EYN.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/os_workgroup-952E46HS3FSM2FSI7OE3A0ZLH.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Metal-32GJJ6BHNMA3JEAMRE31U5Q2J.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_SwiftConcurrencyShims-4XSQW4MRHDOO6NMDBGJU8BX3U.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/_Builtin_stdatomic-B30H9S2OSTJO2ZBH6WK7WYA06.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/simd-BE6J9RL0G5T0LNDKZVT961UDJ.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/CoreImage-2APJKR7JU3IBAQUQ13MWF9GMA.pcm /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv-dependencies-1.json (in target 'xmcvv' from project 'xmcvv')
+
+CompileSwift normal arm64 (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling AppModel.swift, DeviceDetailView.swift, DeviceListView.swift, LoginView.swift, Models.swift, P2PCrypto.swift, ScreenEngine.swift, ScreenView.swift, SettingsView.swift, SignalClient.swift, Theme.swift, TileContainer.swift, XmcvvApp.swift, GeneratedAssetSymbols.swift (in target 'xmcvv' from project 'xmcvv')
+
+SwiftDriver\ Compilation\ Requirements xmcvv normal arm64 com.apple.xcode.tools.swift.compiler (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name xmcvv -O -whole-module-optimization @/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos -F /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-generated-files.hmap -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-own-target-headers.hmap -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv-project-headers.hmap -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv-Swift.h -working-directory /Users/runner/work/xmcvv-ios/xmcvv-ios/ios -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources/xmcvv-Swift.h /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv-Swift.h (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv-Swift.h -o /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/DerivedSources/xmcvv-Swift.h
+
+Copy /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.swiftmodule (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.swiftmodule /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.swiftdoc (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.swiftdoc /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.abi.json (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.abi.json /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.swiftsourceinfo (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.swiftsourceinfo /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+Ld /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/xmcvv normal (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -Os -L/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos -F/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos -filelist /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.swiftmodule @/Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv-linker-args.resp -framework WebRTC -o /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/xmcvv
+
+LinkAssetCatalog /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/Assets.xcassets (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    builtin-linkAssetCatalog --thinned /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app --plist-output /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/Assets.car (in target 'xmcvv' from project 'xmcvv')
+note: Emplaced /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/AppIcon60x60@2x.png (in target 'xmcvv' from project 'xmcvv')
+
+ProcessInfoPlistFile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/Info.plist /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/Info.plist (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    builtin-infoPlistUtility /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/Sources/xmcvv/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -additionalcontentfile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/assetcatalog_generated_info.plist -scanforprivacyfile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/Frameworks/WebRTC.framework -requiredArchitecture arm64 -o /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/Info.plist
+
+ExtractAppIntentsMetadata (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.qVj02q/Metal.xctoolchain --module-name xmcvv --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.xmcvv.app --output /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app --target-triple arm64-apple-ios16.0 --binary-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/xmcvv --dependency-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv_dependency_info.dat --stringsdata-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.SwiftFileList --metadata-file-list /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/Objects-normal/arm64/xmcvv.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-15 10:17:04.167 appintentsmetadataprocessor[2585:11485] Starting appintentsmetadataprocessor export
+2026-12-15 10:17:04.198 appintentsmetadataprocessor[2585:11485] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/xmcvv --scan-folder /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/Frameworks --scan-folder /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/PlugIns --scan-folder /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/SystemExtensions --scan-folder /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/Extensions --platform iphoneos --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.qVj02q/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+GenerateDSYMFile /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app.dSYM /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/xmcvv (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/xmcvv -o /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app.dSYM
+
+AppIntentsSSUTraining (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/Info.plist --temp-dir-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/ssu --bundle-id com.xmcvv.app --product-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app --extracted-metadata-path /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/Metadata.appintents --metadata-file-list /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Intermediates.noindex/xmcvv.build/Release-iphoneos/xmcvv.build/xmcvv.DependencyMetadataFileList --source-file /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app/Info.plist --archive-ssu-assets
+2026-12-15 10:17:04.272 appintentsnltrainingprocessor[2608:11560] Parsing options for appintentsnltrainingprocessor
+2026-12-15 10:17:04.273 appintentsnltrainingprocessor[2608:11560] Starting AppIntents SSU YAML Generation
+2026-12-15 10:17:04.278 appintentsnltrainingprocessor[2608:11560] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    builtin-RegisterExecutionPolicyException /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app
+
+Validate /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    builtin-validationUtility /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app (in target 'xmcvv' from project 'xmcvv')
+    cd /Users/runner/work/xmcvv-ios/xmcvv-ios/ios
+    /usr/bin/touch -c /Users/runner/work/xmcvv-ios/xmcvv-ios/ios/build/Build/Products/Release-iphoneos/xmcvv.app
+
+** BUILD SUCCEEDED **
+
