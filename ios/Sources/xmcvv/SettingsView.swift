@@ -184,7 +184,7 @@ struct SettingsView: View {
     private var aboutSection: some View {
         VStack(alignment: .leading, spacing: 8) {
             sectionHeader("关于", systemImage: "info.circle")
-            Text("xmcvv 1.0 · iOS 16+ · iPhone")
+            Text(AppVersion.text + " · iOS 16+ · iPhone")
                 .font(.system(size: 12, design: .monospaced))
                 .foregroundColor(Theme.textSecondary)
             Text("连接信息仅保存在本机 UserDefaults；未签名版本通过侧载安装。")

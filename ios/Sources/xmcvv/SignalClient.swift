@@ -62,7 +62,7 @@ struct SignalClient {
         request.timeoutInterval = 8
         request.setValue("Bearer " + token, forHTTPHeaderField: "Authorization")
         request.setValue("application/json", forHTTPHeaderField: "Accept")
-        request.setValue("xmcvv-ios/1.0", forHTTPHeaderField: "User-Agent")
+        request.setValue(AppVersion.userAgent, forHTTPHeaderField: "User-Agent")
         return request
     }
 
@@ -118,7 +118,10 @@ struct SignalClient {
     /// 出现在设备列表里只会误导人，解析后直接过滤掉。
     static func isWatchdog(_ device: DeviceInfo) -> Bool {
         if device.hostKind.lowercased() == "watchdog" { return true }
-        return device.id.uppercased().hasSuffix("-W")
+        if device.id.uppercased().hasSuffix("-W") { return true }
+        // 老版本被控端可能不带 host_kind，但名字固定是 watchdog，兜底过滤。
+        let name = device.name.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+        return name == "watchdog" || name.hasSuffix(" watchdog")
     }
 
     static func decodeDevices(_ data: Data) throws -> [DeviceInfo] {

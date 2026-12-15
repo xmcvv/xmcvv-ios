@@ -189,3 +189,19 @@ enum Format {
         return "\(secs) 秒"
     }
 }
+
+/// App 版本信息（设置页、失败卡片、User-Agent 共用），
+/// 避免像 1.3 那样把 "xmcvv 1.0" 硬编码在关于页里导致装错版本也看不出来。
+enum AppVersion {
+    static var short: String {
+        (Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String) ?? "—"
+    }
+
+    static var build: String {
+        (Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String) ?? "—"
+    }
+
+    static var text: String { "xmcvv \(short) (\(build))" }
+
+    static var userAgent: String { "xmcvv-ios/\(short)" }
+}

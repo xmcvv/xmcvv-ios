@@ -217,6 +217,30 @@ struct ScreenView: View {
                     .fixedSize(horizontal: false, vertical: true)
                     .padding(.horizontal, 6)
 
+                if !engine.diagnostics.isEmpty {
+                    ScrollView {
+                        VStack(alignment: .leading, spacing: 2) {
+                            ForEach(engine.diagnostics.indices, id: \.self) { index in
+                                Text(engine.diagnostics[index])
+                                    .font(.system(size: 9.5, design: .monospaced))
+                                    .foregroundColor(Theme.textTertiary)
+                                    .frame(maxWidth: .infinity, alignment: .leading)
+                                    .textSelection(.enabled)
+                            }
+                        }
+                        .padding(8)
+                    }
+                    .frame(maxHeight: 150)
+                    .background(
+                        RoundedRectangle(cornerRadius: 10, style: .continuous)
+                            .fill(Color.black.opacity(0.35))
+                    )
+                }
+
+                Text(AppVersion.text)
+                    .font(.system(size: 10, design: .monospaced))
+                    .foregroundColor(Theme.textTertiary)
+
                 HStack(spacing: 10) {
                     Button {
                         engine.restart()
