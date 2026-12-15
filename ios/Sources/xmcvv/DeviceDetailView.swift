@@ -44,6 +44,7 @@ struct DeviceDetailView: View {
         }
         .navigationTitle("设备详情")
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar(.visible, for: .navigationBar)
         .toolbarColorScheme(.dark, for: .navigationBar)
         .toolbarBackground(Theme.bgTop, for: .navigationBar)
         .toolbarBackground(.visible, for: .navigationBar)
